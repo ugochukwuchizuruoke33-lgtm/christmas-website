@@ -29,10 +29,10 @@ body {
 }
 main {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
+    grid-template-columns:  1fr;
+    gap: 20;
     padding: 20px;
-    width: 90%;
+    width: 92%;
     max-width: 1200px;
     margin:auto;
 }
@@ -74,17 +74,19 @@ main {
     box-shadow: 4px 4px 40px rgb(236, 2, 14);
     transform: scale(0.98);
 }
-@media (max-width:  768px) {
+@media (max-width:  600px) {
     .services-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-        .maim {
+        .main {
             grid-template-columns: 1fr;
+            width: 92%;
+            gap: 20px;
         }
             .intro h1 {
                 font-size: 15px;
                 line-height: 1.6;
-                max-width: 100px
+                max-width: 100%;
             }
         .services-heading h2 {
             font-size: 26px;
